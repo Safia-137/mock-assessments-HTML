@@ -1,0 +1,30 @@
+body {
+      color:#000000;
+      background-color:#C0C0C0;
+      font-family: Verdana;
+	  font-size: 13px;
+    }
+    -->
+	
+    table.inner2 td{
+	border-width: 1px;
+	padding: 8px;
+	border-style: solid;
+	border-color: #F2973C;
+	background-color: #FDFCE9;
+	
+}
+div.correctans {
+border:1px solid #000000; 
+border-color:#36AD32; 
+border-radius:5px; 
+box-shadow: 1px 1px 1px #36AD32;
+
+}
+div.incorrectans {
+border:1px solid #000000; 
+border-color:#F81909; 
+border-radius:5px; 
+box-shadow: 1px 1px 1px #F81909;
+
+}

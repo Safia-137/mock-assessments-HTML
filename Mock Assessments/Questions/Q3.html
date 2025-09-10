@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="generator" content="CoffeeCup HTML Editor (www.coffeecup.com)">
+    <meta name="dcterms.created" content="Wed, 29 Oct 2014 09:19:03 GMT">
+    <meta name="description" content="">
+    <meta name="keywords" content="">
+    <title></title>
+    
+    <!-- Including the javascript to disable right-click in browser-->
+	<link rel="stylesheet" href="Style.css">
+	<!-- Including the stylesheet-->
+	<script src="disablerightclick.js" type="text/javascript">
+	</script>
+	
+	<script>
+	// function to enable the button when any one of the raido button is selected
+	function buttonEnable(){
+	   document.getElementById('submit').disabled=false;
+	}
+	// function to check for correct/incorrect answer
+	function isOneChecked() {
+  // All radio buttons for each row...
+  var chxA = document.getElementsByName('A');
+  var chxB = document.getElementsByName('B');
+  var chxC = document.getElementsByName('C');
+  var chxD = document.getElementsByName('D');
+  
+  // check the required radio buttons are selected or not
+  // each radio button group (A,B,C,D) has two radio buttons. One for true and one for false
+  // For each group, the radio button index begins at 0. Index 0 is for True and 1 is for false.
+   if (chxA[0].checked && chxB[1].checked && chxC[0].checked && chxD[1].checked) 
+   	{    
+	//no modifications required in this section.
+		document.getElementById('fontcolor').color="green";
+		document.getElementById('message').innerHTML="Yes, that's correct.";
+		document.getElementById('answer').src="Images/CorrectSmiley.jpg";
+		document.getElementById('answer').style.height='30px';
+		document.getElementById('answer').style.width='30px';
+		document.getElementById('submit').disabled=true;
+		chxA[0].disabled=true; chxA[1].disabled=true; chxB[0].disabled=true; chxB[1].disabled=true;
+		chxC[0].disabled=true; chxC[1].disabled=true; chxD[0].disabled=true; chxD[1].disabled=true;
+		document.getElementById('divans').className="correctans";
+		}
+    else{
+	   
+	   document.getElementById('fontcolor').color="red";
+	   //modify the correct selection value here
+	   document.getElementById('message').innerHTML="No, that’s incorrect. The correct selections are: (A)-True, (B)-False, (C)-True, and (D)-False.";
+	   document.getElementById('answer').src="Images/IncorrectSmiley.jpg";
+	   document.getElementById('answer').style.height='30px';
+	   document.getElementById('answer').style.width='30px';
+	   document.getElementById('submit').disabled=true;
+	   chxA[0].disabled=true; chxA[1].disabled=true; chxB[0].disabled=true; chxB[1].disabled=true;
+	   chxC[0].disabled=true; chxC[1].disabled=true; chxD[0].disabled=true; chxD[1].disabled=true;
+	   document.getElementById('divans').className='incorrectans';
+    } 
+
+  return false;
+}
+
+</script>
+  </head>
+  
+  <body>
+<center>
+<!--Add the Book Name here -->
+ <b><font face="Calibri" color="#111C9E" size="6">Next Level Analytics for Digital Marketing</font></b> <br/><br/>
+ <!-- outer table -->
+  <table style="width:1000px; height:600px; box-shadow: 2px 2px 2px #111C9E; border-radius:10px; background-color:#FFFFFF">
+  <!-- first row of outer table. -->
+  <tr><td style="vertical-align:top; text-align:left;"><font face="Calibri" color="#000000" size="3">
+  <!-- Add Session Name >> Topic Name here-->
+  <b>Advanced Customer Analytics and Segmentation >> Customer Lifetime Value Analysis</b>
+  </font>
+  <hr/>
+  </td></tr>
+  <!-- second row of outer table-->
+  <tr><td style="vertical-align:top">
+  <center>
+  <!--inner table 1-->
+  <table style="width:880px; height:400px; box-shadow: 2px 2px 2px #9E4211; border-radius:10px; background-color:#FFFFFF">
+  <!-- first row of inner table 1-->
+  <tr><td style="vertical-align:top; text-align:left;">
+  <img src="Images/QIcon.jpg" alt="Online Varsity" height="55" width="55">
+  <b><font face="Verdana" color="#000000" size="5"> Knowledge Check </font></b><br/><br/>
+  <hr/>
+  </td></tr>
+  <!-- second row of inner table 1-->
+  <tr><td style="vertical-align:top;text-align:left;">
+  <!-- Add the question number and question stem here-->
+ Q3. Which of the following statements about CLV are true and which are false?
+  <br/><br/>
+  <font color="green">Select an option for each statement and then click <b>Submit</b>. </font>
+  <br/> <br/>
+ 
+  <!-- inner table2-->
+  <table class="inner2">
+   <!-- Add column names here-->
+  <tr><td></td> <td style="text-align:center; font-weight:bold; ">Statements</td><td style="text-align:center; font-weight:bold; ">True</td><td style="text-align:center; font-weight:bold; ">False</td></th>
+  <tr><td>(A)</td>
+  <td><!-- Add the first option here-->
+CLV helps in predicting the future revenue from a customer over their entire relationship.
+
+
+</td>
+    <td style="text-align:center;">   <input type = "radio" name = "A" id = "A" value = "A" onchange="buttonEnable()" /> </td>
+         <td style="text-align:center;"> <input type = "radio" name = "A" id = "A" value = "A"  onchange="buttonEnable()"/> </td>
+		   </tr>
+  <tr><td>(B)</td>
+  <td><!-- Add the second option here-->
+Discount rate optimization has no effect on CLV accuracy.
+
+
+</td>
+      <td style="text-align:center;">   <input type = "radio" name = "B" id = "B" value = "B" onchange="buttonEnable()" /> </td>
+         <td style="text-align:center;"> <input type = "radio" name = "B" id = "B" value = "B"  onchange="buttonEnable()"/> </td>
+  </tr>
+  <tr><td>(C)</td>
+  <td><!-- Add the third option here-->
+Predictive CLV modeling uses past transactions and behavioral data.
+
+
+</td>
+   <td style="text-align:center;">   <input type = "radio" name = "C" id = "C" value = "C" onchange="buttonEnable()" /> </td>
+         <td style="text-align:center;"> <input type = "radio" name = "C" id = "C" value = "C" onchange="buttonEnable()" /> </td>
+  </tr>
+  <tr><td>(D)</td>
+  <td><!-- Add the fourth option here-->
+LibreOffice Writer is used to implement CLV formula calculations.
+
+
+</td>
+  <td style="text-align:center;">   <input type = "radio" name = "D" id = "D" value = "D" onchange="buttonEnable()" /> </td>
+         <td style="text-align:center;"> <input type = "radio" name = "D" id = "D" value = "D" onchange="buttonEnable()" /> </td>
+  </tr>
+  
+  </table>
+   </td></tr>
+   
+   <!-- third row of inner table 1-->
+   <tr><td style="text-align:left;">
+  <br/> 
+  <button id="submit" name="Submit" style="background-color:#F5A9A9; width:75px; height:25px; font:bold 13px Verdana; border:0px solid; border-radius:5px; box-shadow: 2px 2px 2px #9E4211;" onclick="isOneChecked()" disabled><b>Submit</b></button>
+  <br/><br/>
+  <div id="divans" style="height:40px; width:length;" >
+  &nbsp;<img id="answer" src=""/>
+  <font id="fontcolor" color="#FF0000"><b><span id="message" /></b> </p></font>
+  </div>
+  <br/>
+  </td></tr>
+   
+  <tr> <td><!-- Specify the question number and total questions here-->
+  <div style="float: left; width:80px; text-align:center"> <b>03 of 10</b></div>
+   <div style="float: right; width:70px">
+    <!-- Specify the next question page name here. In case there is no next page, set the disabled property-->
+  <form action="Q4.html"> <button id="next" name="Next" style="background-color:#A6AEE4; width:length;"><b>Next</b></button> </form>
+  </div>
+  
+  <div style="float: right; width:70px;">
+  <!-- Specify the previous question page name here. In case there is no previous page, set the disabled property-->
+  <form action="Q2.html"> <button id="prev" name="Prev" style="background-color:#A6AEE4; width:length;" ><b>Prev</b></button> </form>
+  </div>
+   
+ 
+  <br/>
+  </td> </tr>
+  </table>
+   
+  </center>
+  
+  <!-- closing of outer table-->
+
+  <br/><br/>
+  
+ 
+  </table>
+  </center>
+  </body>
+</html>

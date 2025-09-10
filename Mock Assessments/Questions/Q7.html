@@ -1,0 +1,199 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="generator" content="CoffeeCup HTML Editor (www.coffeecup.com)">
+    <meta name="dcterms.created" content="Wed, 29 Oct 2014 09:19:03 GMT">
+    <meta name="description" content="">
+    <meta name="keywords" content="">
+    <title></title>
+    
+    <!-- Including the javascript to disable right-click in browser-->
+	<link rel="stylesheet" href="Style.css">
+	<!-- Including the stylesheet-->
+	<script src="disablerightclick.js" type="text/javascript">
+	</script>
+	
+	<script>
+	// function to enable the button when any one of the drop-down is selected
+	function buttonEnable(){
+	   document.getElementById('submit').disabled=false;
+	}
+	// function to check for correct/incorrect answer
+	function isOneChecked() {
+	// check the value in each drop-down to match with the correct value. Here value starts at 1 for each drop-down
+  if(document.getElementById('Option1').value=='4' 
+&& document.getElementById('Option2').value=='3' 
+&& document.getElementById('Option3').value=='2'
+&& document.getElementById('Option4').value=='1' )
+   {      
+   //no modifications required in this section.
+   document.getElementById('fontcolor').color="green";
+	  document.getElementById('message').innerHTML="Yes, that's correct.";
+	  document.getElementById('answer').src="Images/CorrectSmiley.jpg";
+		document.getElementById('answer').style.height='30px';
+		document.getElementById('answer').style.width='30px';
+		document.getElementById('submit').disabled=true;
+		document.getElementById('Option1').disabled=true; document.getElementById('Option2').disabled=true;
+		document.getElementById('Option3').disabled=true; document.getElementById('Option4').disabled=true; 
+		document.getElementById('divans').className="correctans";
+	  }
+  else{
+      document.getElementById('fontcolor').color="red";
+	   //modify the correct selection value here
+     document.getElementById('message').innerHTML="No, that’s incorrect. The correct selections are: (A)-(4), (B)-(3), (C)-(2), and (D)-(1).";
+	  document.getElementById('answer').src="Images/IncorrectSmiley.jpg";
+	   document.getElementById('answer').style.height='30px';
+	   document.getElementById('answer').style.width='30px';
+	   document.getElementById('submit').disabled=true;
+	   document.getElementById('Option1').disabled=true; document.getElementById('Option2').disabled=true;
+		document.getElementById('Option3').disabled=true; document.getElementById('Option4').disabled=true; 
+		document.getElementById('divans').className='incorrectans';
+	 }
+  return false;
+}
+
+</script>
+  </head>
+  
+  <body>
+<center>
+<!--Add the Book Name here -->
+ <b><font face="Calibri" color="#111C9E" size="6">Next Level Analytics for Digital Marketing</font></b> <br/><br/>
+ <!-- outer table -->
+  <table style="width:1000px; height:600px; box-shadow: 2px 2px 2px #111C9E; border-radius:10px; background-color:#FFFFFF">
+  <!-- first row of outer table. Add Module Name >> Topic Name here-->
+  <tr><td style="vertical-align:top;text-align:left;"><font face="Calibri" color="#000000" size="3">
+  <!-- Add Session Name >> Topic Name here-->
+  <b>Predictive Analytics and Forecasting >> Time Series Decomposition Types</b>
+  </font>
+  <hr/>
+  </td></tr>
+  <!-- second row of outer table-->
+  <tr><td style="vertical-align:top">
+  <center>
+  <!--inner table 1-->
+  <table style="width:880px; height:400px; box-shadow: 2px 2px 2px #9E4211; border-radius:10px; background-color:#FFFFFF">
+  <!-- first row of inner table 1-->
+  <tr><td style="vertical-align:top; text-align:left;">
+  <img src="Images/QIcon.jpg" alt="Online Varsity" height="55" width="55">
+  <b><font face="Verdana" color="#000000" size="5"> Knowledge Check </font></b><br/><br/>
+  <hr/>
+  </td></tr>
+  <!-- second row of inner table 1-->
+  <tr><td style="vertical-align:top; text-align:left;">
+  <!-- Add the question number and question stem here-->
+ Q7. Match the following components of time series analysis with their correct function.
+  <br/><br/>
+  <font color="green">Select the matching option for each statement and then click <b>Submit</b>. </font>
+  <br/> <br/>
+ 
+  <!-- inner table2-->
+  <table class="inner2">
+  <!-- Add the column headers here-->
+  <tr><td></td><td style="text-align:center; font-weight:bold; ">Characteristics</td><td></td><td style="text-align:center; font-weight:bold; ">Functions</td></tr>
+  <tr><td>(A)</td>
+  <td> <!-- Add the first option of left column here-->
+Trend
+
+</td><td>
+           <select id = "Option1" onchange="buttonEnable()">
+               <option value = "1">1</option>
+               <option value = "2">2</option>
+               <option value = "3">3</option>
+               <option value = "4">4</option>
+             </select> </td> 
+			 <td><!-- Add the first option of right column here-->
+(1)	Irregular component remaining after trend and seasonality are removed
+
+
+</td></tr>
+  <tr><td>(B)</td>
+  <td><!-- Add the second option of left column here-->
+Seasonality
+
+
+</td><td>
+  <select id = "Option2" onchange="buttonEnable()">
+               <option value = "1">1</option>
+               <option value = "2">2</option>
+               <option value = "3">3</option>
+               <option value = "4">4</option>
+             </select></td>
+			 <td><!-- Add the second option of right column here-->
+(2)	Random and unexplained variations in data
+
+</td></tr>
+  <tr><td>(C)</td>
+  <td><!-- Add the third option of left column here-->
+Residual
+
+</td><td>
+  <select id = "Option3" onchange="buttonEnable()">
+               <option value = "1">1</option>
+               <option value = "2">2</option>
+               <option value = "3">3</option>
+               <option value = "4">4</option>
+             </select></td>
+			 <td><!-- Add the third option of right column here-->
+(3)	Repeating patterns that occur at regular intervals
+
+
+</td></tr>
+</td></tr>
+  <tr><td>(D)</td>
+  <td><!-- Add the third option of left column here-->
+Noise
+
+</td><td>
+  <select id = "Option4" onchange="buttonEnable()">
+               <option value = "1">1</option>
+               <option value = "2">2</option>
+               <option value = "3">3</option>
+               <option value = "4">4</option>
+             </select></td>
+			 <td><!-- Add the third option of right column here-->
+(4)	Long-term direction or movement in data
+
+</td></tr>
+ 
+   </table>
+   <!-- third row of inner table 1-->
+   <tr><td style="text-align:left;">
+  <br/> 
+  <button id="submit" name="Submit" style="background-color:#F5A9A9; width:75px; height:25px; font:bold 13px Verdana; border:0px solid; border-radius:5px; box-shadow: 2px 2px 2px #9E4211;" onclick="isOneChecked()" disabled><b>Submit</b></button>
+  <br/><br/>
+  <div id="divans" style="height:40px; width:length;" >
+  &nbsp;<img id="answer" src=""/>
+  <font id="fontcolor" color="#FF0000"><b><span id="message" /></b> </p></font>
+  </div>
+  <br/>
+  </td></tr>
+  <!-- fourth row of inner table 1-->
+  
+  <tr> <td><!-- Specify the question number and total questions here-->
+  <div style="float: left; width:80px; text-align:center"> <b>07 of 10</b></div>
+   <div style="float: right; width:70px">
+   <!-- Specify the next question page name here. In case there is no next page, set the disabled property-->
+  <form action="Q8.html"> <button id="next" name="Next" style="background-color:#A6AEE4; width:length;"><b>Next</b></button> </form>
+  </div>
+  
+  <div style="float: right; width:70px;">
+  <!-- Specify the previous question page name here. In case there is no previous page, set the disabled property-->
+  <form action="Q6.html"> <button id="prev" name="Prev" style="background-color:#A6AEE4; width:length;"><b>Prev</b></button> </form>
+  </div>
+   
+ 
+  <br/>
+  </td> </tr>
+  </table>
+   
+  </center>
+  
+  <!-- closing of outer table-->
+  <br/><br/>
+ 
+  </table>
+  </center>
+  </body>
+</html>
